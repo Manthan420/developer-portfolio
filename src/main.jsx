@@ -10,6 +10,7 @@ import Skills from "./pages/Skills";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import Certifications from "./pages/Certifications";
 
 import "./index.css";
 
@@ -25,6 +26,10 @@ const router = createBrowserRouter([
       {
         path: "projects",
         Component: Projects,
+      },
+      {
+        path: "certifications",
+        Component: Certifications,
       },
       {
         path: "skills",

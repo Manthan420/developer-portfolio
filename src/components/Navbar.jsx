@@ -20,6 +20,15 @@ function Navbar() {
           </NavLink>
 
           <NavLink
+            to="/certifications"
+            className={({ isActive }) =>
+              isActive ? "nav-link active" : "nav-link"
+            }
+          >
+            Certifications
+          </NavLink>
+
+          <NavLink
             to="/skills"
             className={({ isActive }) =>
               isActive ? "nav-link active" : "nav-link"
@@ -27,6 +36,7 @@ function Navbar() {
           >
             Technologies
           </NavLink>
+          
 
           <NavLink
             to="/about"

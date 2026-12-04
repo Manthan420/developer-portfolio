@@ -1079,3 +1079,269 @@ a {
     height: 34px;
   }
 }
+
+/* =========================
+   CERTIFICATIONS PAGE
+========================= */
+
+.certifications-page {
+  width: min(var(--max-width), calc(100% - 64px));
+  min-height: calc(100vh - 152px);
+  margin: 0 auto;
+  padding: 72px 0 80px;
+}
+
+.certifications-header {
+  max-width: 760px;
+  margin-bottom: 50px;
+}
+
+.certifications-header .eyebrow {
+  margin-bottom: 14px;
+}
+
+.certifications-header h1 {
+  margin-bottom: 18px;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.certifications-intro {
+  color: #686868;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.certification-card {
+  padding: 28px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.certification-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+}
+
+.aws-certification {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: center;
+  gap: 42px;
+  padding: 34px;
+}
+
+.aws-badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.aws-badge img {
+  display: block;
+  width: 100%;
+  max-width: 210px;
+  height: auto;
+  object-fit: contain;
+}
+
+.certification-status {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 6px 12px;
+  border-radius: 30px;
+  background: #e9f6ed;
+  color: #247a43;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.certification-issuer {
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.certification-card h2 {
+  margin-bottom: 14px;
+  font-size: 21px;
+  line-height: 1.4;
+  letter-spacing: -0.4px;
+}
+
+.certification-description {
+  margin-bottom: 20px;
+  color: #686868;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.certification-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent-blue);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.certification-link:hover {
+  text-decoration: underline;
+}
+
+.certification-link span {
+  font-size: 17px;
+}
+
+.certification-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.certification-label {
+  color: #777;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+.certification-check {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #e9f6ed;
+  color: #247a43;
+  font-weight: 700;
+}
+
+.certification-details {
+  margin: -8px 0 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+
+/* =========================
+   CERTIFICATION LOGOS
+========================= */
+
+.certification-badge-wrap {
+  display: grid;
+  flex: 0 0 220px;
+  width: 220px;
+  min-height: 180px;
+  place-items: center;
+}
+
+.certification-logo {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+/* AWS badge */
+
+.certification-logo--badge {
+  width: 180px;
+  max-width: 180px;
+  max-height: 180px;
+}
+
+/* Google and Udemy logos */
+
+.certification-logo--wordmark {
+  width: 220px;
+  max-width: 220px;
+  max-height: 120px;
+}
+
+/* =========================
+   CERTIFICATION CARDS
+========================= */
+
+.certification-card-featured {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 32px;
+}
+
+.certification-details {
+  flex: 1;
+  min-width: 0;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 700px) {
+
+  .certifications-page {
+    width: calc(100% - 40px);
+    padding: 44px 0 55px;
+  }
+
+  .certifications-header {
+    margin-bottom: 35px;
+  }
+
+  .certifications-header h1 {
+    font-size: 39px;
+    letter-spacing: -1.5px;
+  }
+
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certification-card-featured {
+    grid-column: auto;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .certification-badge-wrap {
+    flex: none;
+    width: 100%;
+    min-height: 140px;
+  }
+
+  .certification-logo--badge {
+    width: 140px;
+    max-height: 140px;
+  }
+
+  .certification-logo--wordmark {
+    max-width: 220px;
+    max-height: 100px;
+  }
+
+  .certification-details {
+    width: 100%;
+  }
+
+}
